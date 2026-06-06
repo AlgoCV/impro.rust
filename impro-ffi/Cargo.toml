@@ -1,0 +1,13 @@
+[package]
+name = "impro-ffi"
+description = "Raw Rust FFI bindings for the ImPro C API."
+edition.workspace = true
+version.workspace = true
+rust-version.workspace = true
+
+[lib]
+name = "impro_ffi"
+
+[lints]
+workspace = true
+

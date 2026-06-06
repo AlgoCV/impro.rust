@@ -1,0 +1,13 @@
+[package]
+name = "impro"
+description = "Safe Rust API for the ImPro image-processing C API."
+edition.workspace = true
+version.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+impro-ffi = { path = "../impro-ffi" }
+
+[lints]
+workspace = true
+
